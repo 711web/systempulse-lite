@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Swift / SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj
+*.xcworkspace
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts
+dist/
+release/
+*.dmg
+*.zip
+*.app/

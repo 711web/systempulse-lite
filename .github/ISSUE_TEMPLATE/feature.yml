@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a new feature or improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like SystemPulse to do?
+      description: Describe the feature and the workflow it would unlock.
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Lite or Pro?
+      description: Help us scope where this lands. Pro features are paid; Lite stays focused on monitoring.
+      options:
+        - Lite (free, open source)
+        - Pro (paid)
+        - Not sure
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this important?
+      description: What problem does it solve? Who else might want this?
